@@ -475,11 +475,6 @@ p{margin:0}
 .links li a{display:flex;justify-content:space-between;padding-block:14px;border-bottom:1px solid var(--rule);text-decoration:none}
 .links li a:hover{color:var(--jay)}
 /* plan */
-.plan-sec{padding-block:48px;border-top:1px solid var(--rule)}
-.plan-sec>.grid{row-gap:20px}
-.plan-sec .bracket{grid-column:1 / span 3}
-.plan-sec .body{grid-column:4 / span 9;min-width:0}
-@media (max-width:860px){.plan-sec .bracket,.plan-sec .body{grid-column:1 / -1}}
 .sitemap{overflow-x:auto;padding-bottom:6px}
 .sm{min-width:860px;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;position:relative;padding-top:74px}
 .sm::before{content:"";position:absolute;top:50px;left:10%;right:10%;height:1px;background:var(--ink)}
@@ -810,19 +805,7 @@ a.sm-node:hover{background:var(--ink);color:var(--paper)}
 .spec b{font-weight:700;color:var(--alu-ink)}
 @media (max-width:600px){.spec{gap:14px;padding:14px 16px}.spec .etch{font-size:10px;letter-spacing:.08em}}
 
-/* designer notes drawer */
-.notes-btn{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;
-  background:#1E46FF;color:#fff;border:0;border-radius:999px;padding:10px 16px;font-size:var(--fs-s);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;
-  display:inline-flex;gap:8px;align-items:center;box-shadow:0 8px 24px rgba(30,70,255,.3)}
-@media (max-width:720px){.notes-btn{left:auto;right:max(14px,env(safe-area-inset-right,0px));width:44px;height:44px;padding:0;justify-content:center;font-size:16px}.notes-btn span{display:none}}
-.notes{position:fixed;z-index:90;right:0;top:0;bottom:0;width:min(440px,100vw);background:var(--paper);border-left:1px solid var(--ink);
-  padding:calc(24px + env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) 24px;overflow-y:auto;
-  transform:translateX(100%);transition:transform .4s var(--ease);visibility:hidden}
-.notes.open{transform:none;visibility:visible}
-.notes h2{font-size:var(--fs-m);margin-bottom:4px}
-.notes .tag{font-size:var(--fs-xs);letter-spacing:.08em;text-transform:uppercase;color:var(--jay)}
-.notes ul{padding-left:18px;margin:16px 0 0;display:grid;gap:12px}
-.notes-close{position:absolute;right:18px;top:calc(18px + env(safe-area-inset-top,0px));background:none;border:1px solid var(--rule);border-radius:50%;width:34px;height:34px;cursor:pointer}
+
 
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:10px 16px;font-size:var(--fs-s);opacity:0;transition:.3s var(--ease);z-index:100;pointer-events:none}
 .toast.show{opacity:1;transform:translate(-50%,0)}
@@ -1250,72 +1233,6 @@ a.sm-node:hover{background:var(--ink);color:var(--paper)}
   </div>
 </section>
 
-<!-- ================= PLAN ================= -->
-<section class="view" data-view="plan">
-  <div class="wrap page-head"><div class="grid"><h1>The plan</h1><p class="lede muted">What each page is for, what came over from the current website, and what I left out.</p></div></div>
-  <div class="wrap">
-    <section class="plan-sec"><div class="grid"><h2 class="bracket">THE IDEA</h2><div class="body" style="display:grid;gap:12px;max-width:68ch">
-      <p><b>Paper you read, aluminum you hold.</b> Pages are quiet paper with pixel drawings. Metal is only for a few things: the contact card, the settings panel, the result plates on projects and the label in the footer. Dark mode is a warm charcoal with soft off-white text, never pure black or pure white.</p>
-      <p>Home tells the story. Works shows proof. About gives the facts. Contact hands over the card.</p>
-    </div></div></section>
-
-    <section class="plan-sec"><div class="grid"><h2 class="bracket">FROM HELENA</h2><div class="body cuts">
-      <div><b>Double rules</b><span>A thick and a thin line open every section, like a newspaper. They replace the big bracket headings.</span></div>
-      <div><b>Small labels</b><span>Each section is named by a small icon and a bracket label, so the content leads.</span></div>
-      <div><b>Hairline columns</b><span>Jobs, tools, school and works sit in columns split by thin lines, not boxes. You can scan a whole section at once.</span></div>
-      <div><b>One big paragraph</b><span>About opens with your story in large text beside your portrait, the way her site opens.</span></div>
-      <div><b>Color on hover</b><span>She keeps pictures gray until you point at them. Here pictures stay 1-bit until you hover, and tool icons stay ink.</span></div>
-      <div><b>Highlighter links</b><span>Links fill with a light Blue Jay tint when you point at them.</span></div>
-      <div><b>A handle on the rule</b><span>@evch1204 sits on the line under the About masthead, like her @minoraxis.</span></div>
-      <div><s>Her serif font</s><span>Left out. JetBrains Mono is part of your Figma, and a second font would change the voice.</span></div>
-    </div></div></section>
-
-    <section class="plan-sec"><div class="grid"><h2 class="bracket">ADDED</h2><div class="body cuts">
-      <div><b>Job history</b><span>On About, in columns. Six roles, DeepSpace first. It did not need its own page.</span></div>
-      <div><b>Current projects</b><span>All 10 projects from the live site, with results and links. Nine have real screenshots.</span></div>
-      <div><b>Year of commits</b><span>A standard GitHub chart in Blue Jay blue. Hover or tap a day to see its count.</span></div>
-
-      <div><b>Certificates</b><span>Five, listed plainly next to school.</span></div>
-      <div><b>Toolkit icons</b><span>The same tools as your live site, plus C++, in five groups. Ink until you hover.</span></div>
-      <div><b>Demo videos</b><span>Linked from the four DeepSpace projects that have one.</span></div>
-    </div></div></section>
-
-    <section class="plan-sec"><div class="grid"><h2 class="bracket">LEFT OUT</h2><div class="body cuts">
-      <div><s>Lab page</s><span>Removed, as you asked. Its projects are already in Works, and old Lab links now open Works.</span></div>
-      <div><s>The eclipse</s><span>Gone from every page, along with its layout switch.</span></div>
-      <div><s>Handwritten font and wobbly lines</s><span>They belong to the sketchbook site. Two drawing styles would fight.</span></div>
-      <div><s>World map</s><span>The four story chapters already tell the journey.</span></div>
-      <div><s>Hello intro animation</s><span>The plain Home is stronger when it shows at once.</span></div>
-      <div><s>Résumé preview</s><span>A picture of a page is hard to read. The PDF link stays.</span></div>
-      <div><s>Contact form</s><span>It never sent anything, and the live site doesn't have one. Email and the copy button do the job.</span></div>
-      <div><s>City coordinates list on About</s><span>It repeated the Home story.</span></div>
-    </div></div></section>
-
-    <section class="plan-sec"><div class="grid"><h2 class="bracket">PAGES</h2><div class="body"><div class="sitemap"><div class="sm">
-      <a class="sm-root" href="#home">HOME / STORY</a>
-      <div class="sm-col"><a class="sm-node" href="#works">WORKS</a><div class="sm-sub">10 projects</div><div class="sm-sub">Screenshots, demos</div></div>
-      <div class="sm-col"><a class="sm-node new" href="#skills">SKILLS</a><div class="sm-sub">Daily tools, what I do</div><div class="sm-sub">GitHub, how I work</div></div>
-      <div class="sm-col"><a class="sm-node" href="#contact">CONTACT</a><div class="sm-sub">Aluminum card</div><div class="sm-sub">Email, links</div></div>
-      <div class="sm-col"><a class="sm-node" href="#about">ABOUT</a><div class="sm-sub">Experience</div><div class="sm-sub">School</div></div>
-      <div class="sm-col"><a class="sm-node" href="#nowhere">404</a><div class="sm-sub">Lost plane</div></div>
-    </div></div></div></div></section>
-
-    <section class="plan-sec"><div class="grid"><h2 class="bracket">COLORS</h2><div class="body swatches">
-      <div class="sw"><div style="background:#FBF8F6"></div><p>Paper</p></div>
-      <div class="sw"><div style="background:#1B1A18"></div><p>Charcoal, for dark mode</p></div>
-      <div class="sw"><div style="background:#1E46FF"></div><p>Blue Jay, the only accent</p></div>
-      <div class="sw"><div class="alu" data-tilt-sheen></div><p>Aluminum</p></div>
-    </div></div></section>
-
-    <section class="plan-sec"><div class="grid"><h2 class="bracket">TO CONFIRM</h2><div class="body"><ul class="check">
-      <li>Ergonomic research date: the new résumé says 2026, the older one says 2025, and the code was posted in September 2025. I used 2025.</li>
-      <li>NBA, gaming and hand tracking projects: the 2025 date is when the code was posted.</li>
-      <li>The START caption says TW, 2002, from the Figma. The live site gives no year.</li>
-      <li>The HOME caption now says SH, 2017, the start of high school. The Figma says SH, 2002.</li>
-    </ul></div></div></section>
-  </div>
-</section>
-
 <!-- ================= 404 ================= -->
 <section class="view" data-view="lost">
   <div class="wrap lost">
@@ -1342,7 +1259,7 @@ a.sm-node:hover{background:var(--ink);color:var(--paper)}
     </div>
     <div class="foot-row">
       <small>© 2026 Tei (Evan) Chang</small>
-      <nav aria-label="Footer"><a href="#works">Works</a><span>—</span><a href="#skills">Skills</a><span>—</span><a href="#about">About</a><span>—</span><a href="#contact">Contact</a><span>—</span><a href="#plan">The plan</a></nav>
+      <nav aria-label="Footer"><a href="#works">Works</a><span>—</span><a href="#skills">Skills</a><span>—</span><a href="#about">About</a><span>—</span><a href="#contact">Contact</a></nav>
       <button class="ulink to-top" type="button" id="to-top">Back to top ↑</button>
     </div>
   </div>
@@ -1350,14 +1267,6 @@ a.sm-node:hover{background:var(--ink);color:var(--paper)}
 
 <div class="peek" id="peek" aria-hidden="true"><canvas width="200" height="112"></canvas><span class="cap"></span></div>
 
-<button class="notes-btn" id="notes-btn" aria-expanded="false" aria-controls="notes" aria-label="Design notes">✎ <span>Design notes</span></button>
-<aside class="notes" id="notes" aria-label="Design notes">
-  <button class="notes-close" id="notes-close" aria-label="Close notes">×</button>
-  <p class="tag" id="notes-tag">Page</p>
-  <h2 id="notes-title">Notes</h2>
-  <ul id="notes-list"></ul>
-  <p style="margin-top:24px"><a class="ulink" href="#plan" id="notes-plan">Read the full plan →</a></p>
-</aside>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -1850,7 +1759,7 @@ $$("[data-proof]").forEach(el => { el.innerHTML = el.dataset.proof.split(" ").ma
       { n:"Git", c:"Version control", note:"Every project, in small commits with clear messages.", bg:"#F05032" },
       { n:"Docker", c:"Containers", note:"So an app runs the same on my Mac and on a server.", bg:"#2496ED" },
       { n:"npm", c:"Packages", note:"Installing packages and running build scripts.", bg:"#CB3837" },
-      { n:"Markdown", c:"Docs", note:"READMEs, notes and plans, like the one behind this site.", bg:"#111111", fin:"satin" } ] }
+      { n:"Markdown", c:"Docs", note:"READMEs, notes and project plans.", bg:"#111111", fin:"satin" } ] }
   ];
   const LAYOUT = {
     3:[[5,14,30,-5],[37,30,27,5],[69,10,26,-3]],
@@ -1962,7 +1871,7 @@ function togglePop(btn, pop, force){
 $("#btn-status").addEventListener("click", e => { e.stopPropagation(); togglePop(e.currentTarget, $("#pop-status")); });
 $("#btn-display").addEventListener("click", e => { e.stopPropagation(); togglePop(e.currentTarget, $("#pop-display")); });
 document.addEventListener("click", e => { if (!e.target.closest(".pop")) { $$(".pop").forEach(p => p.hidden = true); $$(".tool").forEach(b => b.setAttribute("aria-expanded","false")); } });
-document.addEventListener("keydown", e => { if (e.key === "Escape"){ $$(".pop").forEach(p => p.hidden = true); closeNotes(); } });
+document.addEventListener("keydown", e => { if (e.key === "Escape"){ $$(".pop").forEach(p => p.hidden = true); } });
 
 const root = document.documentElement;
 function applyPref(k, v){
@@ -1995,29 +1904,6 @@ $("#copy-email").addEventListener("click", () => {
 });
 $("#to-top").addEventListener("click", () => window.scrollTo({ top:0, behavior: still() ? "instant" : "smooth" }));
 function still(){ return root.classList.contains("calm") || matchMedia("(prefers-reduced-motion: reduce)").matches; }
-/* ---------------- notes drawer ---------------- */
-const NOTES = {
-  home:["Home","The plain version",["No top line on Home: it opens straight on your name and intro. Your name also sits in the top left.","Under your name: Tei Chang, then your three roles, one per line: software engineer, full stack developer, forward deployed engineer.","No face on the name and no drawing on the page: the first screen just says who you are, with two links, See my work and Get in touch.","Your story has its own MY STORY label, and the page ends with three big links: Works, Skills and Contact.","Selected works is gone. Home is your story; Works has the projects.","The first screen still fills the whole window, like your Figma frame."]],
-  skills:["Skills","New page",["One big line on what you do, with a small index beside it.","What I do: software, AI and data, and UI/UX design, each with real work as proof.","Toolbox: four outlined folders in the same thin ink lines as the rest of the page. They sit side by side and scroll sideways, with the next one peeking in.","The old Stack list is folded in, so each tool shows up once. Work team is Claude Code, Codex, Cursor and MCP. Code & delivery holds GitHub, Git, Docker, npm and Markdown.","Each tool is a thick die-cut sticker in its real colors. Point at one and it lifts toward you. MCP has no common logo, so it is drawn as a plug.","Claude Code is redrawn from its terminal mascot, with tall pixels like the original.","What I do: each column now has a 1-bit picture and links to real work.","On GitHub: your contribution chart moved here, with stats worked out from it, a language bar and six pinned projects.","How I work: four steps. Please check these sound like you."]],
-  works:["Works","Your 10 current projects",["Cards are now the first view: a screenshot, a title, one line and a link, split by thin lines. The list is one click away.","The list now matches your live site. Older school projects are gone.","Two filters, Apps and Data, the same groups your live site uses.","The pixel drawings stay here. Real screenshots wait inside each project."]],
-  case:["Project","One layout for all",["The result sits on a small screwed-on aluminum plate.","Opens like a front page: a masthead line, the title and one large summary beside it.","The basic facts sit in a row of thin-line columns, replacing the metal plate.","Your full case-study write-ups from the live site are back: Why, how it works, results and what is next, each with its own figure.","Each part has its heading on the left, which stays in view while you read, and the text on the right. A row of part links sits at the top.","At a glance keeps the numbered list of what it does and the result plate.","Ends with cards for the previous and next project."]],
-  about:["About","Organized like a front page",["Starts with one large paragraph beside your portrait, the way Helena's site opens.","Experience is now in columns you can read at once. No more rows to click open.","Toolkit is grouped into five lists. Icons stay ink until you hover, then show their own color.","School and certificates share one row."]],
-  contact:["Contact","The card",["Same masthead as About. Your one line sits large beside the card.","A new row lists every way to reach you, each with one link.","The card looks the same. Only the 2025 on the back is gone.","The eclipse and the form are gone, so the card has the page to itself.","The résumé link now works."]],
-  plan:["The plan","Overview",["What I added, what I left out, and what I need you to confirm."]],
-  lost:["404","A lost page",["The plane from the story flies away."]]
-};
-const notesEl = $("#notes"), notesBtn = $("#notes-btn");
-function fillNotes(view){
-  const [title, tag, items] = NOTES[view] || NOTES.home;
-  $("#notes-title").textContent = title; $("#notes-tag").textContent = tag;
-  $("#notes-list").replaceChildren(...items.map(t => { const li = document.createElement("li"); li.textContent = t; return li; }));
-}
-function openNotes(){ notesEl.classList.add("open"); notesBtn.setAttribute("aria-expanded","true"); }
-function closeNotes(){ notesEl.classList.remove("open"); notesBtn.setAttribute("aria-expanded","false"); }
-notesBtn.addEventListener("click", () => notesEl.classList.contains("open") ? closeNotes() : openNotes());
-$("#notes-close").addEventListener("click", closeNotes);
-$("#notes-plan").addEventListener("click", closeNotes);
-
 /* ---------------- aluminum card: chip, tilt, sheen, flip ---------------- */
 $$(".cc-chip").forEach(c => { const a = art("chip", 40, 30); c.getContext("2d").drawImage(a,0,0); });
 
@@ -2047,7 +1933,7 @@ document.addEventListener("pointermove", e => {
 });
 
 /* ---------------- router ---------------- */
-const VIEWS = ["home","works","skills","about","contact","plan"];
+const VIEWS = ["home","works","skills","about","contact"];
 function route(){
   let h = location.hash.slice(1) || "home"; let view = "lost";
   if (h === "lab"){ h = "works"; history.replaceState(null, "", "#works"); }
@@ -2058,7 +1944,7 @@ function route(){
   root.classList.add("route-" + view);
   const navKey = view === "case" ? "works" : view;
   $$("[data-nav]").forEach(a => a.dataset.nav === navKey ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));
-  fillNotes(view); peek.classList.remove("show");
+  peek.classList.remove("show");
   window.scrollTo({ top:0, behavior:"instant" });
   onScroll();
 }
