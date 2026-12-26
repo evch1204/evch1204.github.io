@@ -3,6 +3,9 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '17 9 * * *' # once a day, so the GitHub section stays current
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -23,6 +26,9 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
+      - run: npm run github # latest contributions and repositories; keeps the saved ones if GitHub can't be reached
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

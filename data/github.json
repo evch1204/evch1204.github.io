@@ -1,0 +1,131 @@
+{
+ "calendar": {
+  "start": "2025-12-21",
+  "end": "2026-12-26",
+  "counts": [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23,0,19,0,0,0,0,0,0,0,1,0,0,0,9,30,36,0,11,9,24,12,0,32,14,0,26,16,20,0,20,0,2,0,37,30,0,37,24,4,19,14,58,31,10,0,2,4,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,5,6,0,0,0,0,3,3,1,0,0,0,0,0,0,9,0,0,0,0,2,3,0,0,0,2,4,5,8,0,2,3,0,0,2,3,1,4,8,0,0,3,2,3,2,6,0,0,4,3,4,3,0,0,0,3,3,10,8,3,1,3,6,9,1,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,2,1,0,1,0,0,2,1,0,0,0,2,0,1,0,0,0,0,0,0,0,0,0,11,0,0,0,0,0,0,0,0,0,3,4,16,0,0,56,13,47,16,0,9,0,3,4,31,4,3,1,15,26,50,37,5,6,1,23,28,3,12,1,9,0,3,11,8,8,11,2,0,0,16,19,7,6,16,7,0,14,24,22,6,23,0,0,4,1,17,28,6,0,0,19,8,16,22,8,0,0,1,41,32,8,0,0,0,61,53,48,28,46,0,0,70,53,44,0,0,0,0,92,28,25,50,14,0,0,9,13,3,20,17,0,0,25,60,21,28,17,0,0,50,19,68,12,12,6
+  ],
+  "levels": "10000000000000000000000020200000001000123011210210212020103203212142101100100000000000000100000000001000001001000000000000000100110000111000000100001100011110110011111001111100111100011111111110000100000000000000010000000011010011000101000000000100000000011100413101011211112331112211110111111001211110122120011121002112100132100044323004430000422310011121002422100324111"
+ },
+ "repos": [
+  {
+   "name": "mow-your-commits",
+   "about": "Your GitHub contribution graph as a doodle lawn you can mow, playable in the browser or added to your README with a GitHub Action",
+   "lang": "JavaScript",
+   "pushed": "2026-12-26",
+   "url": "https://github.com/evch1204/mow-your-commits",
+   "live": "https://evch1204.github.io/mow-your-commits/"
+  },
+  {
+   "name": "evch1204.github.io",
+   "about": "My personal portfolio site, built with React, TypeScript, Vite and Tailwind CSS",
+   "lang": "HTML",
+   "pushed": "2026-12-16",
+   "url": "https://github.com/evch1204/evch1204.github.io",
+   "live": "https://evch1204.github.io"
+  },
+  {
+   "name": "evch1204",
+   "about": "My GitHub profile README",
+   "lang": null,
+   "pushed": "2026-11-11",
+   "url": "https://github.com/evch1204/evch1204",
+   "live": ""
+  },
+  {
+   "name": "claude-pr-review-skill",
+   "about": "A Claude Code and Codex skill that reviews pull requests like a senior engineer: every finding verified, at most two grouped comments, and a clear merge verdict. Includes a benchmark against other review tools.",
+   "lang": "HTML",
+   "pushed": "2026-11-10",
+   "url": "https://github.com/evch1204/claude-pr-review-skill",
+   "live": ""
+  },
+  {
+   "name": "Doodle-Life",
+   "about": "A walkable 3D sketchbook of real cities, drawn in black ink on cream paper and rendered live in the browser with three.js",
+   "lang": "JavaScript",
+   "pushed": "2026-11-05",
+   "url": "https://github.com/evch1204/Doodle-Life",
+   "live": ""
+  },
+  {
+   "name": "glc-anatomy",
+   "about": "Source for a take-apart isometric figure of a 2016 Mercedes-Benz GLC 300 4MATIC, built with Anatomy",
+   "lang": "HTML",
+   "pushed": "2026-11-04",
+   "url": "https://github.com/evch1204/glc-anatomy",
+   "live": ""
+  },
+  {
+   "name": "sidecar-pane",
+   "about": "A read-only terminal viewer that sits beside Claude Code, showing changes, files, subagents and token usage",
+   "lang": "HTML",
+   "pushed": "2026-11-03",
+   "url": "https://github.com/evch1204/sidecar-pane",
+   "live": ""
+  },
+  {
+   "name": "liquid-glass-icon",
+   "about": "Glass Desk: a working macOS-style desktop in the browser, with apps, a dock and a menu bar all drawn in frosted glass",
+   "lang": "TypeScript",
+   "pushed": "2026-10-14",
+   "url": "https://github.com/evch1204/liquid-glass-icon",
+   "live": ""
+  },
+  {
+   "name": "notchcode",
+   "about": "The MacBook notch as a companion for Claude Code: see every session and answer permission requests with one key",
+   "lang": "C#",
+   "pushed": "2026-10-13",
+   "url": "https://github.com/evch1204/notchcode",
+   "live": ""
+  },
+  {
+   "name": "hand_tracker",
+   "about": "Hand tracking 3d cube controller using MediaPipe and OpenCV",
+   "lang": "Python",
+   "pushed": "2025-12-15",
+   "url": "https://github.com/evch1204/hand_tracker",
+   "live": ""
+  },
+  {
+   "name": "EMGT311-ENGR184-Final-Project",
+   "about": "Course project classifying high- and low-risk muscle activity from bicep and deltoid EMG sensors with logistic regression and random forests",
+   "lang": "Jupyter Notebook",
+   "pushed": "2025-09-05",
+   "url": "https://github.com/evch1204/EMGT311-ENGR184-Final-Project",
+   "live": ""
+  },
+  {
+   "name": "Gaming-Statistic-Web-Scrapping-Analysis",
+   "about": "Scrapes Valorant leaderboard stats from Mobalytics and explores player performance in a Jupyter notebook",
+   "lang": "Jupyter Notebook",
+   "pushed": "2025-09-04",
+   "url": "https://github.com/evch1204/Gaming-Statistic-Web-Scrapping-Analysis",
+   "live": ""
+  },
+  {
+   "name": "NBA-Statistic-Analysis---184-Proj",
+   "about": "Predicts NBA player rankings from season stats using KNN and decision trees, with a trade simulator built on the results",
+   "lang": "Jupyter Notebook",
+   "pushed": "2025-09-04",
+   "url": "https://github.com/evch1204/NBA-Statistic-Analysis---184-Proj",
+   "live": ""
+  },
+  {
+   "name": "AI-Motivation-Web-Application",
+   "about": "Generates personalized motivational speeches with GPT-2 and reads them aloud using IBM Watson text-to-speech",
+   "lang": "Jupyter Notebook",
+   "pushed": "2025-09-04",
+   "url": "https://github.com/evch1204/AI-Motivation-Web-Application",
+   "live": ""
+  }
+ ],
+ "pinned": [
+  "evch1204.github.io",
+  "mow-your-commits",
+  "notchcode",
+  "Doodle-Life",
+  "glc-anatomy",
+  "sidecar-pane"
+ ]
+}
